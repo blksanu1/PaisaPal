@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "PaisaPal",
+    "slug": "paisapal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.paisapal.app",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "com.paisapal.app",
+      "supportsTablet": true
+    },
+    "plugins": ["expo-sqlite"]
+  }
+}
